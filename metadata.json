@@ -1,0 +1,8 @@
+{
+  "name": "NeuralOS | Next-Gen AI Assistant",
+  "description": "A unified AI operating system powered by Gemini, featuring advanced chat, video synthesis, image creation, and neural app building.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
